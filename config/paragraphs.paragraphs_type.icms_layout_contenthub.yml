@@ -7,7 +7,7 @@ id: icms_layout_contenthub
 label: 'Content Hub'
 icon_uuid: null
 icon_default: null
-description: 'The <em>Content Hub</em> is a set of functionalities and data structures that allows you to capture topic contributions, which can be supplemented based on structured data.'
+description: Shows an automatically updated list of content hub articles, either as a filterable overview or limited to chosen topics or the topics of the current page. Can be displayed as a grid or slider. Use it for topic overview pages or to point to related articles.
 behavior_plugins:
   paragraphs_blokkli_data:
     enabled: true
